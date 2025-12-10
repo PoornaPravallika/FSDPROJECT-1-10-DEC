@@ -1,10 +1,11 @@
 git commands:
 git init
+git config --global user.name "PoornaPravallika"
+git config --global user.email "2400032439@kluniversity.in"
 git add .
-git commit -m "your commit message"
+git commit -m "commit"
+git branch -M main
+git remote add origin https://github.com/PoornaPravallika/FSDPROJECT-1-10.git
 git push -u origin main
-git config --global user.name "Your Name"
-git config --global user.email "your@email.com"
-git checkout branchname
-git remote add origin https://github.com/username/repo.git
+git checkout
 git log
